@@ -1,3 +1,17 @@
+- title: "局部代数的正分次与新 Yau 代数的可解性"
+  authors:
+    - "Zhiwen Liu"
+    - "Stephen S.-T. Yau"
+    - "Hao Zuo"
+  venue: "arXiv 预印本"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.03016"
+    - label: "PDF"
+      url: "https://arxiv.org/pdf/2612.03016"
+  summary_expert: "该工作利用一个导子的伴随谱及代数在导子空间上的乘法作用，给出有限维交换复局部代数具有无负次数导子的正整数分次的判据。孤立超曲面奇点的新 Yau 代数可解，唯一的例外是与 D₄ 型奇点稳定解析等价的情形，此时新 Yau 代数同构于 gl₂(ℂ)。论文还分类了沿基座方向作平凡扩张后无负次数导子的正分次，并证明加权齐次新模代数不存在负次数导子。作者说明曾使用 ChatGPT（包括通过 AIM 框架）辅助语言润色、数学表述和证明技术细节，并对 AI 辅助内容进行了审阅和核验。"
+  summary_public: "在孤立奇点附近，超曲面的对称性往往不易直接看出。新 Yau 代数用来描述这些无穷小对称性。论文证明，除了稳定 D₄ 型这一类奇点外，新 Yau 代数都是可解的。论文还给出一个判据，判断能否为局部代数赋予正权重，同时排除会降低权重的导子。"
+
 - title: "Quantitative Homogenization and Global Lipschitz Estimates for Elasticity with Periodic Rigid Inclusions"
   authors:
     - "Yuanhang Liu"
