@@ -1,3 +1,17 @@
+- title: "Positive gradings of local algebras and solvability of new Yau algebras"
+  authors:
+    - "Zhiwen Liu"
+    - "Stephen S.-T. Yau"
+    - "Hao Zuo"
+  venue: "arXiv preprint"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2612.03016"
+    - label: "PDF"
+      url: "https://arxiv.org/pdf/2612.03016"
+  summary_expert: "Gives a criterion for a finite-dimensional commutative local complex algebra to admit a positive integer grading with no negative-degree derivations, using the adjoint spectrum of a derivation and the algebra's multiplication action on derivations. The new Yau algebra of an isolated hypersurface singularity is solvable except in the stable analytic type D₄, where it is isomorphic to gl₂(ℂ). The paper also classifies positive gradings without negative-degree derivations on trivial extensions by socle directions and proves that weighted homogeneous new moduli algebras have no negative-degree derivations. The authors report using ChatGPT, including through AIM, for language editing, mathematical exposition, and technical proof details. They reviewed and verified the AI-assisted material."
+  summary_public: "Near an isolated singularity, a hypersurface can have symmetries that are hard to see directly. This work shows that the new Yau algebra, which describes those infinitesimal symmetries, is solvable in all but one class of singularities, known as stable type D₄. It also gives a test for when a local algebra can be assigned positive weights without allowing derivations that lower them."
+
 - title: "Quantitative Homogenization and Global Lipschitz Estimates for Elasticity with Periodic Rigid Inclusions"
   authors:
     - "Yuanhang Liu"
